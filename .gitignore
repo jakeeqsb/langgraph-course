@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+
+./.agents/*
+.agents
+./.vscode/*
+.vscode
+
+/activate/*
+activate/*
+
+/chroma_db/*
+./chroma_db/*
+chroma_db/*
+
+
+
